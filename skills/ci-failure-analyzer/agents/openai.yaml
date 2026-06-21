@@ -1,0 +1,4 @@
+interface:
+  display_name: "CI Failure Analyzer"
+  short_description: "Find the root cause of failed CI checks"
+  default_prompt: "Use $ci-failure-analyzer to analyze these CI logs."

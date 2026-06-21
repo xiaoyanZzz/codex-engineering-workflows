@@ -1,0 +1,4 @@
+interface:
+  display_name: "RAG Evaluator"
+  short_description: "Evaluate retrieval and answer quality with evidence"
+  default_prompt: "Use $rag-evaluator to evaluate the current RAG changes."

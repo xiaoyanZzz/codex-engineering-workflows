@@ -1,0 +1,4 @@
+interface:
+  display_name: "Test Generator"
+  short_description: "Add focused tests that protect important behavior"
+  default_prompt: "Use $test-generator to add focused tests for the target module."

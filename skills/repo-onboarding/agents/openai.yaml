@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repository Onboarding"
+  short_description: "Understand a repository before changing its code"
+  default_prompt: "Use $repo-onboarding to analyze this repository before making changes."

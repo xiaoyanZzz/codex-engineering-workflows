@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Debugger"
+  short_description: "Diagnose failures in agent planning and execution"
+  default_prompt: "Use $agent-debugger to diagnose this agent execution failure."

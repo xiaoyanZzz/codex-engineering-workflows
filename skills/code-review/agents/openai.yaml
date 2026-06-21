@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Review"
+  short_description: "Find correctness and engineering risks in code changes"
+  default_prompt: "Use $code-review to review the current diff and report findings."
